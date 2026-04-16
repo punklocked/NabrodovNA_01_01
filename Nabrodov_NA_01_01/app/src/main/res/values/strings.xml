@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Nabrodov_NA_01_01</string>
+    <string name="title">Конвертер единиц информации</string>
+    <string name="button_start">Начать</string>
+    <string name="input_number">Введите число</string>
+    <string name="from_string">Из</string>
+    <string name="into_string">В</string>
+    <string name="result_string">Результат</string>
+    <string name="button_calculate">Вычислить</string>
+    <string name="byte_string">Байт</string>
+    <string name="kbyte_string">Килобайт</string>
+    <string name="mbyte_string">Мегабайт</string>
+    <string name="gbyte_string">Гигабайт</string>
+</resources>
